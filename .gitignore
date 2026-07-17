@@ -1,0 +1,34 @@
+# ComfyUI installation — upstream code, models, outputs, inputs, user data, logs all live here.
+# NEVER commit: contains personal generations and 100+ GB of model weights.
+ComfyUI/
+
+# Virtual environments
+.venv/
+venv/
+
+# comfy-cli install artifacts
+override.txt
+requirements.compiled
+
+# Logs
+*.log
+
+# Local config & secrets
+.env
+config.local.json
+
+# Safety net: media and model weights must never enter this repo
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.webm
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
